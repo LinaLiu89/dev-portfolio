@@ -1,16 +1,49 @@
-# React + Vite
+# 🌐 Personal Portfolio Website
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A modern, responsive portfolio website built with React and Tailwind CSS to showcase my web development projects, skills, and contact information.
 
-Currently, two official plugins are available:
+🚀 **Live Demo:**  
+https://your-portfolio-link.netlify.app
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+📂 **GitHub Repository:**  
+https://github.com/LinaLiu89/your-portfolio-repo
 
-## React Compiler
+---
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+# 📸 Preview
 
-## Expanding the ESLint configuration
+![Portfolio Preview](./public/preview.png)
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+---
+
+# 🧑‍💻 About the Project
+
+This portfolio website was developed to present my web development projects in a clean, responsive, and user-friendly layout.  
+It demonstrates my ability to build reusable components, implement responsive design, and deploy modern web applications.
+
+---
+
+# ✨ Features
+
+- Responsive design (mobile-first)
+- Modern UI built with Tailwind CSS
+- Reusable React components
+- Project showcase section
+- Live Demo links for projects
+- GitHub repository links
+- Clean layout and smooth hover effects
+- Deployed to production
+
+---
+
+# 🛠 Tech Stack
+
+- **Frontend:** React
+- **Styling:** Tailwind CSS
+- **Build Tool:** Vite
+- **Icons:** Lucide React
+- **Deployment:** Netlify
+
+---
+
+# 📂 Project Structure

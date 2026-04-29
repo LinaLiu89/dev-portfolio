@@ -7,7 +7,13 @@ const projects = [
     url: "https://backroads-app123.netlify.app/",
     imgUrl: "../proj-logos/project-1.png",
   },
-  { name: "", description: "", url: "", imgUrl: "" },
+  {
+    name: "My Portfolio",
+    description:
+      "A responsive portfolio website built with React and Tailwind CSS to showcase web development projects with live demos and source code.",
+    url: "https://portfolio-lina123.netlify.app/",
+    imgUrl: "../proj-logos/project-2.png",
+  },
   { name: "", description: "", url: "", imgUrl: "" },
 ];
 const Projects = () => {
